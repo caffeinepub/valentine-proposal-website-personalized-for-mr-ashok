@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Main Valentine's Day proposal application celebrating 26 years of marriage, featuring an interactive state machine with personalized messaging for the user's husband Mr. Ashok, including initial proposal screen, yes/no buttons with playful responses, and a celebratory success state with confetti and romantic animations.",
+  "frontend/src/index.css": "Global styles with Valentine-themed OKLCH color palette (reds, pinks, creams) for both light and dark modes, plus custom animations for floating hearts, fade-ins, confetti, and other romantic effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Valentine color tokens and custom design system settings to support the romantic theme consistently across all components."
+}

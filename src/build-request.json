@@ -1,0 +1,58 @@
+{
+  "kind": "build_request",
+  "title": "Enhance proposal page personalization for 26-year marriage",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "text": "Update the initial (pre-acceptance) hero copy to explicitly reflect that Mr. Ashok is the user’s husband and that they have been a couple for 26 years, using polished, heartfelt English text while keeping the existing Yes/No proposal interaction intact.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Add more quality in it as he is my husband and we are couple since 26 yrs"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the initial screen, the text clearly states that Mr. Ashok is the user’s husband and references being a couple for 26 years.",
+        "The primary question/call-to-action remains present and understandable (the Yes/No flow still works as before).",
+        "All user-facing text is in English and reads naturally (no placeholder text)."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Upgrade the success (post-acceptance) screen messaging to celebrate a long-lasting relationship by referencing 26 years together and acknowledging Mr. Ashok as the user’s husband, with improved wording that feels more premium/meaningful while preserving the existing celebratory visuals and animations.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Add more quality in it as he is my husband and we are couple since 26 yrs"
+        ]
+      },
+      "acceptanceCriteria": [
+        "After clicking “Yes”, the success message includes a reference to 26 years together and addresses Mr. Ashok as the user’s husband.",
+        "Existing confetti/celebration visuals and transitions continue to render and animate correctly.",
+        "No new backend logic is introduced; changes are implemented purely in the frontend copy/UI."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text.",
+    "Do not edit files under frontend/src/components/ui (compose existing UI components instead).",
+    "Do not modify frontend immutable hook/entry files (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx).",
+    "Do not serve images from the backend; keep static assets under frontend/public/assets/generated when needed."
+  ],
+  "nonGoals": [
+    "Adding new authentication methods beyond existing Internet Identity setup.",
+    "Adding a database, external APIs, or any backend storage for the relationship details.",
+    "Major redesign of the overall Valentine theme (colors/typography) beyond copy/layout refinements needed to improve perceived quality."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

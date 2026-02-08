@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build a Valentine-themed proposal website personalized with the name \"Mr. Ashok\", emphasizing that he is the user's husband and they have been a couple for 26 years.",
+  "architectural_notes": [
+    "Valentine-themed proposal website with personalized content including the name \"Mr. Ashok\".",
+    "Personalization should reference that Mr. Ashok is the user's husband and they have been together for 26 years (copy and/or subtle celebratory animation)."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-valentine-proposal-website-with-a-clear-hero-section-that-prominently-displays-the-name-mr-ashok-and-communicates-that-the-site-is-a-romantic-proposal",
+      "title": "Create a single-page Valentine proposal website with a clear hero section that prominently displays the name “Mr. Ashok” and communicates that the site is a romantic proposal.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-interactive-proposal-flow-with-clear-call-to-action-buttons-e-g-yes-and-no-and-a-celebratory-success-state-when-the-user-accepts",
+      "title": "Implement an interactive proposal flow with clear call-to-action buttons (e.g., “Yes” and “No”) and a celebratory success state when the user accepts.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-creative-valentine-visual-theme-not-blue-purple-with-consistent-typography-spacing-and-component-styling-across-the-page",
+      "title": "Apply a cohesive, creative Valentine visual theme (not blue/purple) with consistent typography, spacing, and component styling across the page.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-to-support-the-valentine-theme-and-render-them-in-the-ui-from-frontend-public-assets-generated-do-not-serve-images-from-the-backend",
+      "title": "Add generated static image assets to support the Valentine theme and render them in the UI from frontend/public/assets/generated (do not serve images from the backend).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-initial-pre-acceptance-hero-copy-to-explicitly-reflect-that-mr-ashok-is-the-user-s-husband-and-that-they-have-been-a-couple-for-26-years-using-polished-heartfelt-english-text-while-keeping-the-existing-yes-no-proposal-interaction-intact",
+      "title": "Update the initial (pre-acceptance) hero copy to explicitly reflect that Mr. Ashok is the user’s husband and that they have been a couple for 26 years, using polished, heartfelt English text while keeping the existing Yes/No proposal interaction intact.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-upgrade-the-success-post-acceptance-screen-messaging-to-celebrate-a-long-lasting-relationship-by-referencing-26-years-together-and-acknowledging-mr-ashok-as-the-user-s-husband-with-improved-wording-that-feels-more-premium-meaningful-while-preserving-the-existing-celebratory-visuals-and-animations",
+      "title": "Upgrade the success (post-acceptance) screen messaging to celebrate a long-lasting relationship by referencing 26 years together and acknowledging Mr. Ashok as the user’s husband, with improved wording that feels more premium/meaningful while preserving the existing celebratory visuals and animations.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a Valentine proposal website personalized to display the name \"Mr. Ashok\".",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Enhance the site’s quality/personalization by incorporating messaging and/or light animations that reflect he is the user’s husband and they have been a couple for 26 years.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Valentine proposal website personalized for Mr. Ashok",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

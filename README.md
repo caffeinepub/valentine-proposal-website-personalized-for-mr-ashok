@@ -1,2 +1,3 @@
-# valentine-proposal-website-personalized-for-mr-ashok
-Exported from Caffeine project: Valentine proposal website personalized for Mr. Ashok
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

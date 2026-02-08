@@ -1,0 +1,39 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Personalize proposal flow copy for 26-year marriage",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "summary": "Refresh the pre-acceptance hero copy to clearly state Mr. Ashok is the user’s husband and celebrate 26 years together, while keeping the existing Yes/No interaction unchanged.",
+      "acceptanceCriteria": [
+        "On the initial screen, the text clearly states that Mr. Ashok is the user’s husband and references being a couple for 26 years.",
+        "The primary question/call-to-action remains present and understandable (the Yes/No flow still works as before).",
+        "All user-facing text is in English and reads naturally (no placeholder text)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update only the initial (pre-acceptance) screen copy to explicitly mention that Mr. Ashok is the user’s husband and that they have been a couple for 26 years, keeping the existing Yes/No proposal interaction, state transitions, and layout intact. Continue composing existing shadcn-ui components (Button, Card, CardContent) without editing files under frontend/src/components/ui. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Upgrade the post-acceptance success messaging to celebrate 26 years together and acknowledge Mr. Ashok as the user’s husband, preserving existing celebration visuals and animations.",
+      "acceptanceCriteria": [
+        "After clicking “Yes”, the success message includes a reference to 26 years together and addresses Mr. Ashok as the user’s husband.",
+        "Existing confetti/celebration visuals and transitions continue to render and animate correctly.",
+        "No new backend logic is introduced; changes are implemented purely in the frontend copy/UI."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Revise the success (post-acceptance) text to a more premium/meaningful English message that references 26 years together and identifies Mr. Ashok as the user’s husband, without altering existing confetti overlay, heart/sparkle visuals, or animation classes. Keep the current flow (clicking “Yes” shows success) unchanged and implement purely as frontend copy updates. Continue composing existing shadcn-ui components (Button, Card, CardContent) without editing files under frontend/src/components/ui. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

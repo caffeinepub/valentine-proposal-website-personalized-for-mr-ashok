@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1rem;
+        /* Valentine's Day Palette - Light Mode */
+        --background: 0.98 0.02 15;
+        --foreground: 0.25 0.08 15;
+        --card: 0.99 0.01 15;
+        --card-foreground: 0.25 0.08 15;
+        --popover: 0.99 0.01 15;
+        --popover-foreground: 0.25 0.08 15;
+        --primary: 0.55 0.22 15;
+        --primary-foreground: 0.99 0.01 15;
+        --secondary: 0.96 0.03 15;
+        --secondary-foreground: 0.35 0.08 15;
+        --muted: 0.96 0.03 15;
+        --muted-foreground: 0.55 0.05 15;
+        --accent: 0.92 0.05 15;
+        --accent-foreground: 0.35 0.08 15;
+        --destructive: 0.55 0.22 15;
+        --destructive-foreground: 0.99 0.01 15;
+        --border: 0.90 0.04 15;
+        --input: 0.90 0.04 15;
+        --ring: 0.65 0.18 15;
+        --chart-1: 0.60 0.20 15;
+        --chart-2: 0.70 0.15 25;
+        --chart-3: 0.50 0.18 10;
+        --chart-4: 0.80 0.12 20;
+        --chart-5: 0.75 0.16 18;
+        --sidebar: 0.98 0.02 15;
+        --sidebar-foreground: 0.25 0.08 15;
+        --sidebar-primary: 0.55 0.22 15;
+        --sidebar-primary-foreground: 0.99 0.01 15;
+        --sidebar-accent: 0.96 0.03 15;
+        --sidebar-accent-foreground: 0.35 0.08 15;
+        --sidebar-border: 0.90 0.04 15;
+        --sidebar-ring: 0.65 0.18 15;
+    }
+
+    .dark {
+        /* Valentine's Day Palette - Dark Mode */
+        --background: 0.20 0.08 15;
+        --foreground: 0.98 0.02 15;
+        --card: 0.28 0.08 15;
+        --card-foreground: 0.98 0.02 15;
+        --popover: 0.25 0.08 15;
+        --popover-foreground: 0.98 0.02 15;
+        --primary: 0.75 0.18 15;
+        --primary-foreground: 0.20 0.08 15;
+        --secondary: 0.35 0.08 15;
+        --secondary-foreground: 0.98 0.02 15;
+        --muted: 0.35 0.08 15;
+        --muted-foreground: 0.70 0.05 15;
+        --accent: 0.45 0.10 15;
+        --accent-foreground: 0.98 0.02 15;
+        --destructive: 0.60 0.20 15;
+        --destructive-foreground: 0.98 0.02 15;
+        --border: 0.35 0.08 15;
+        --input: 0.35 0.08 15;
+        --ring: 0.65 0.15 15;
+        --chart-1: 0.65 0.18 15;
+        --chart-2: 0.75 0.14 25;
+        --chart-3: 0.55 0.16 10;
+        --chart-4: 0.85 0.10 20;
+        --chart-5: 0.80 0.14 18;
+        --sidebar: 0.25 0.08 15;
+        --sidebar-foreground: 0.98 0.02 15;
+        --sidebar-primary: 0.75 0.18 15;
+        --sidebar-primary-foreground: 0.20 0.08 15;
+        --sidebar-accent: 0.35 0.08 15;
+        --sidebar-accent-foreground: 0.98 0.02 15;
+        --sidebar-border: 0.35 0.08 15;
+        --sidebar-ring: 0.65 0.15 15;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+@layer utilities {
+    /* Custom Animations */
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0) rotate(0deg);
+            opacity: 0.2;
+        }
+        50% {
+            transform: translateY(-30px) rotate(180deg);
+            opacity: 0.4;
+        }
+    }
+
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes scale-in {
+        from {
+            opacity: 0;
+            transform: scale(0.9);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    @keyframes pulse-slow {
+        0%, 100% {
+            opacity: 1;
+            transform: scale(1);
+        }
+        50% {
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+    }
+
+    @keyframes spin-slow {
+        from {
+            transform: rotate(0deg);
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes confetti {
+        0% {
+            transform: translateY(-100%) rotate(0deg);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+        }
+        90% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(100%) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    .animate-float {
+        animation: float linear infinite;
+    }
+
+    .animate-fade-in {
+        animation: fade-in 0.6s ease-out forwards;
+    }
+
+    .animate-scale-in {
+        animation: scale-in 0.5s ease-out forwards;
+    }
+
+    .animate-pulse-slow {
+        animation: pulse-slow 3s ease-in-out infinite;
+    }
+
+    .animate-spin-slow {
+        animation: spin-slow 4s linear infinite;
+    }
+
+    .animate-confetti {
+        animation: confetti 3s ease-in-out infinite;
+    }
+}
